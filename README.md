@@ -108,3 +108,14 @@ The original host script imports PYNQ and requires the physical FPGA to complete
 ## Scope and limitations
 
 The implementation prices European call options under a constant-volatility geometric Brownian motion model. Random number generation and final discounting remain on the CPU. The included script defaults to one simulation count; the original multi-count benchmark driver is not included. Results depend on the hardware, baseline, parameters and timing methodology. This is an educational computational finance project, not a trading recommendation or production pricing system.
+
+## Interactive Options Mispricing Scanner
+
+Open `index.html` with VS Code Live Server, or deploy this repository root using GitHub Pages. The recreated interface follows the original project screenshot. No dependencies or API keys are required.
+
+- Live Scanner tab: six supported sample tickers, 25 European call contracts per scan.
+- Manual Pricing: configurable spot, strike, volatility, expiry, rate and path count.
+- Monte Carlo: risk-neutral geometric Brownian motion terminal sampling, discounted call payoff; comparison with Black–Scholes (no dividends).
+- CPU timing measures browser calculations, not FPGA execution. Quotes are synthetic, not live market data; signals are educational only.
+- Assistant uses local predefined explanations, not Gemini.
+- Original FPGA files and historical benchmark figures remain unchanged. Browser implementation is separate from the original hardware experiment.
